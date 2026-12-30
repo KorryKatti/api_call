@@ -4,3 +4,29 @@
   
 
 type shit you know what i mean
+
+
+## Requirements
+
+- Linux with Wayland
+- wtype
+- [voxtype](https://voxtype.io/)
+
+## Run
+
+```bash
+python3 api.py
+```
+
+Open `http://localhost:8765` and allow microphone access.
+
+## Controls
+
+- **Hold the phone button** to record.
+- **Release it** to transcribe and type the text.
+- **ENTER** sends the Return key.
+- **ESC** sends the Escape key.
+
+## Notes
+
+The server listens on `0.0.0.0:8765` and has no authentication, so only expose it on trusted networks. Audio files are temporary and removed after transcription.
